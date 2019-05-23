@@ -3,3 +3,4 @@
 
 
 - [PyYAML 5.1](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/PyYAML-5.1)
+- [SQLAlchemy 1.3.3](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/SQLAlchemy-1.3.3)
