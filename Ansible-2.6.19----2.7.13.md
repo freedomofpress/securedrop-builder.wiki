@@ -1,0 +1,24 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+# Ansible 2.6.19->2.7.13
+
+dbcfc9ddf620d05e1147b4c713738045a67c32be7260b11cbdbd84e92b77ca06  ansible-2.6.19.tar.gz
+339c87a1bf9e8555ce1e1c1a9452d8ed1df240944ec1a3fc2e813e6c7d70aeae  ansible-2.7.13.tar.gz
+
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCAAdFiEEzqUj7uYlqhq4j9rZSfPtifhZfvcFAl2c9GMACgkQSfPtifhZ
+fverLhAAv4fQ6ZUnqEflQuPOQOs2+av7nHhMV0/UgQla3pgPtchuVls/SeZ4r/rq
+Hog3OmrjqaZlPNx/did5IslUBC4Zh+ZhX48St5mNu+B065CllYoLjNZ/92ziaATC
+B6/5HJGoTUlqpqmuN4BOvt8hKR8En/NxMzwT3Roi69PjRBIT24LoP8qWLrxm9eG9
+lb0j6d0GfzRyHAyl36Bb9IkL0ZPHCZKe/C4GpMVLCmn20aTObx+4YQxWYmU0ntQp
+Gw+rusx7YcNjn0XQe4XfhNJbGWGaehRLiinAvkWamWEGqGQxxP8fJWG3/CZrVtiv
+v1uE0zlPsC2fcJ9BWYNg7t/gjTluX1H7rRFJmm7/J3nR+TGjMi/vWVuLbgqWB837
+0NZp9z80Sml5SKkUgu3KH4swr2QulZUc2N0gsxEWerf5juarKawYvHu9zqlifbqj
+dQbn2G1vqNvkFPyUExoQTZcgaohxnzgkTWCMQrfVdE94SiB4qL7mPpg9vvrB95fK
+nCPs5810XcDaNQOBF29vxcTD+MHyIsSxDMTttJsqGFo1N5RQFZL/30++dt53dWCy
+RgX84te/mksCxhxaT+V/c+CNy+w2HFov7dltxAUY+/oJQDnqOmU+4XvwVOJ6el4E
+IVl66h0Iy6qsFyRCUxpeQRqkhkVZLkbWAxI/auU/izq+iBo5klQ=
+=NaEA
+-----END PGP SIGNATURE-----
