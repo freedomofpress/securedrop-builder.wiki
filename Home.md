@@ -7,3 +7,4 @@
 - [urlib3 1.24.3](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/urllib3-1.24.3)
 - [prompt_toolkit 2.0.9](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/prompt_toolkit-1.0.15--2.0.9)
 - [cryptography 2.7](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/cryptography-2.3-to-2.7)
+- [redis 3.3.11](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/Redis-3.3.11)
