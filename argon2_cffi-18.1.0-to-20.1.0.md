@@ -1,0 +1,28 @@
+```
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+# argon2_cffi 18.1.0 -> 20.1.0
+
+7e4b75611b73f53012117ad21cdde7a17b32d1e99ff6799f22d827eb83a2a59b  argon2_cffi-18.1.0.tar.gz
+d8029b2d3e4b4cea770e9e5a0104dd8fa185c1724a0f01528ae4826a6d25f97d  argon2-cffi-20.1.0.tar.gz
+
+
+
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEC8E1El6y/5oPiO4cxl/wB8dXZu0FAl87pAQACgkQxl/wB8dX
+Zu3nAQ/5ASUp2o3aGE2ihTlsHStAUSe6le6shCLKXO9FutDN2z+xSYB2Xum1efTB
+ryxl1VJat5WsTw2jGhx8gc8YSl0Kzux1nsFigWjwtKGDmogPD96/yes85Zyih1oD
+topSCtZXkH/+meKkR7owdKSjPlmHijTVSJf3c0vTjVpupGx+V7zd23HtTL8cRqjR
+JSC9ZbxTnA39yLfcgsyddu55A2OrEQ79cgOpguFPT/VHr3M1IKHOdTJ3vpmi+HLh
+PKibLcnSuoNwXFkuzs+3RQEPVM90/8MkAt3lTpoW8apzDlb4XLGITTV8He941poG
+YuZBUDbZoXoC3oQhmVgHJtvv/fXzkIHcJCpbU4pLdUT/GFHsgpyU5FymgCyqybJ0
+8dMjARAGpGyoNlso4iS36wX0vAXviwxfnOO7HRBjMXNbw1C//zHqWTumTIFWs2vu
+ZePNo9VrMimx4M5iwcmxTaXe+2rmdLv6nql6i89y5kGAbLfsPzylUlvkc4PUaRiP
+6b0VmsYEMuqFhRCs/3oZjv8wkSIcvxv++SzPtM5dbOJZPgMIktEN7rIETAos9VeH
+5KLkSAAtlcz16ZN0yV342OtcfzyfY6jYtsCuDD3YOuFpPqWbToKyJQ9qXvmNZ1dC
+kniIjHZOnvtggdyC/Q0JTalp8sckUuFO6ovIef9xy3Kj+FnwaJM=
+=OFa9
+-----END PGP SIGNATURE-----
+```
