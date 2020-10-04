@@ -1,3 +1,4 @@
+```
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
@@ -21,3 +22,4 @@ hjx2uttfN+8rZS9CnoefJlDJ/sK6SGsndtAMek89OS2xfsGu9/ynLbV5BnXzBAKN
 WJwqRqAGDyqCY8KkGqMUD/4NpKO/os2Io8CUw+5KSFjUDIlnm0Q=
 =Do3k
 -----END PGP SIGNATURE-----
+```
