@@ -20,7 +20,3 @@ No, even if a wheel is not reproducible, the derivative Debian package would sti
 ## Why do we care about reproducible wheels?
 
 Any wheels we upload to PyPI should be reproducible so that consumers can verify them. We also care about our external dependencies being reproducible so that we can verify that the wheel came from the source tarball that we diff-reviewed. If all our dependencies were reproducible then we wouldn't need to maintain [local wheels](https://github.com/freedomofpress/securedrop-debian-packaging/tree/main/localwheels). 
-
-## What do we agree on?
-
-It would be useful to threat model the dependency management and build procedures, so we can make an informed decision as to whether the process overhead of using localwheels is worth maintaining.
