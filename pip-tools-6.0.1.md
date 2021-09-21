@@ -121,3 +121,23 @@ Files skipped (0):
 `pip-tools` has 5.2K GitHub stars.
 
 ## Review statement
+
+```
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Reviewed from:
+
+9ed38c73da4993e531694ea151f77048b4dbf2ba7b94c4a569daa39568cc6564  pip-tools-6.2.0.tar.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQEzBAEBCgAdFiEE8m422wF7k3FrJQXVFKLelAvuBhMFAmFKKU0ACgkQFKLelAvu
+BhP4zQf/dTsjMrs/aPl4vV7XjQUD9sEBcG1rO0bCn4GrstfV0O4lviNWftxbWn/P
+t/Q2Lv5NEP9tJWkexvs1MzxeD3sAR+RYVOplWvNz0muuh9mbf6SEmZHTXW7jtYz/
+5awdlueHwcnCWC5FrHzBZ29TPntiOdS1+SyzFeUvMrBMwBmjvfVz6HodCEdEUMte
+hbz+L6yx+10le919EVq23Bgu+DYdAugl44H5SrtG+qrA+89szG2beZ/AUbhn4Lwj
+Xhy4Fuq96aW6fx6T+JmSQuCT306ivKrTx9unbIOuiKgPZbCcpZ3Xi30lFDaEXnhR
+g9wVw+q7zr/v5kzh/+lfDkkRR0K6sA==
+=PTRl
+-----END PGP SIGNATURE-----
+```
