@@ -12,6 +12,4 @@
 
 `pip-tools` has 5.2K GitHub stars.
 
-According to <https://libraries.io/pypi/pytz>,
-
 ## Review statement
