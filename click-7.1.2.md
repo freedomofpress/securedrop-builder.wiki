@@ -366,7 +366,10 @@ Files skipped (0):
 
 ### How popular is this dependency?
 
-Click has 11.3K GitHub stars.  According to <https://libraries.io/pypi/click>, it is a dependency of 12.4K packages and 54.7K repositories.
+As of this review:
+
+* Click has 11.3K GitHub stars.
+* According to <https://libraries.io/pypi/click>, it is a dependency of 12.4K packages and 54.7K repositories.
 
 ## Review statement
 
