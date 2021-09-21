@@ -79,7 +79,7 @@ Files skipped (0):
 
 ### How popular is this dependency?
 
-`pip-tools` has 5.2K GitHub stars.
+`pip-tools` has 5.2K GitHub stars as of this review.
 
 ## Review statement
 
