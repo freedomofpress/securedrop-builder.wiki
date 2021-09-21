@@ -11,108 +11,69 @@
 Bandit finds no high-priority issues:
 
 ```sh-session
-cfm@ozymandias{1043}$ bandit -r piptools    [~/Downloads/pip-tools-6.2.0 11:48]
+cfm@ozymandias{1053}$ bandit -r piptools    [~/Downloads/pip-tools-6.0.1 12:16]
 [main]	INFO	profile include tests: None
 [main]	INFO	profile exclude tests: None
 [main]	INFO	cli include tests: None
 [main]	INFO	cli exclude tests: None
 [main]	INFO	running on Python 3.9.6
-Run started:2021-09-21 18:48:06.798498
+Run started:2021-09-21 19:16:36.035056
 
 Test results:
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
-   Location: piptools/repositories/pypi.py:464
+   Location: piptools/repositories/pypi.py:451
    More Info: https://bandit.readthedocs.io/en/latest/plugins/b101_assert_used.html
-463	            if handler.name == "console":  # pragma: no branch
-464	                assert isinstance(handler, logging.StreamHandler)
-465	                handler.stream = log.stream
+450	            if handler.name == "console":  # pragma: no branch
+451	                assert isinstance(handler, logging.StreamHandler)
+452	                handler.stream = log.stream
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
-   Location: piptools/scripts/compile.py:301
+   Location: piptools/scripts/compile.py:267
    More Info: https://bandit.readthedocs.io/en/latest/plugins/b101_assert_used.html
-300	        # Close the file at the end of the context execution
-301	        assert output_file is not None
-302	        # only LazyFile has close_intelligently, newer IO[Any] does not
-303	        if isinstance(output_file, LazyFile):  # pragma: no cover
+266	        # Close the file at the end of the context execution
+267	        assert output_file is not None
+268	        ctx.call_on_close(safecall(output_file.close_intelligently))
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
-   Location: piptools/utils.py:66
+   Location: piptools/utils.py:60
    More Info: https://bandit.readthedocs.io/en/latest/plugins/b101_assert_used.html
-65	        key = req.name
-66	    assert isinstance(key, str)
-67	    key = key.replace("_", "-").lower()
+59	        key = req.name
+60	    assert isinstance(key, str)
+61	    key = key.replace("_", "-").lower()
 
 --------------------------------------------------
 >> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
    Severity: Low   Confidence: High
-   Location: piptools/utils.py:243
+   Location: piptools/utils.py:258
    More Info: https://bandit.readthedocs.io/en/latest/plugins/b101_assert_used.html
-242	        # test expression (like `extra == "dev"`)
-243	        assert isinstance(token, tuple)
-244	        if token[0].value == "extra":
-
---------------------------------------------------
->> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
-   Severity: Low   Confidence: High
-   Location: piptools/utils.py:315
-   More Info: https://bandit.readthedocs.io/en/latest/plugins/b101_assert_used.html
-314	
-315	        assert isinstance(option, click.Option)
-316	
-317	        # Get the latest option name (usually it'll be a long name)
-318	        option_long_name = option.opts[-1]
-
---------------------------------------------------
->> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
-   Severity: Low   Confidence: High
-   Location: piptools/utils.py:376
-   More Info: https://bandit.readthedocs.io/en/latest/plugins/b101_assert_used.html
-375	    )
-376	    assert (
-377	        requirement is not None
-378	    ), "'pip' is expected to be in the list of pip-tools requirements"
-379	    return requirement.specifier
-
---------------------------------------------------
->> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
-   Severity: Low   Confidence: High
-   Location: piptools/utils.py:401
-   More Info: https://bandit.readthedocs.io/en/latest/plugins/b101_assert_used.html
-400	    paths = json.loads(result)
-401	    assert isinstance(paths, list)
-402	    assert all(isinstance(i, str) for i in paths)
-
---------------------------------------------------
->> Issue: [B101:assert_used] Use of assert detected. The enclosed code will be removed when compiling to optimised byte code.
-   Severity: Low   Confidence: High
-   Location: piptools/utils.py:402
-   More Info: https://bandit.readthedocs.io/en/latest/plugins/b101_assert_used.html
-401	    assert isinstance(paths, list)
-402	    assert all(isinstance(i, str) for i in paths)
-403	    return [os.path.abspath(path) for path in paths]
+257	
+258	        assert isinstance(option, click.Option)
+259	
+260	        # Get the latest option name (usually it'll be a long name)
+261	        option_long_name = option.opts[-1]
 
 --------------------------------------------------
 
 Code scanned:
-	Total lines of code: 2560
-	Total lines skipped (#nosec): 5
+	Total lines of code: 2363
+	Total lines skipped (#nosec): 3
 
 Run metrics:
 	Total issues (by severity):
 		Undefined: 0.0
-		Low: 8.0
+		Low: 4.0
 		Medium: 0.0
 		High: 0.0
 	Total issues (by confidence):
 		Undefined: 0.0
 		Low: 0.0
 		Medium: 0.0
-		High: 8.0
+		High: 4.0
 Files skipped (0):
 ```
 
@@ -128,16 +89,16 @@ Hash: SHA512
 
 Reviewed from:
 
-9ed38c73da4993e531694ea151f77048b4dbf2ba7b94c4a569daa39568cc6564  pip-tools-6.2.0.tar.gz
+3b0c7b95e8d3dfb011bb42cb38f356fcf5d0630480462b59c4d0a112b8d90281  pip-tools-6.0.1.tar.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQEzBAEBCgAdFiEE8m422wF7k3FrJQXVFKLelAvuBhMFAmFKKU0ACgkQFKLelAvu
-BhP4zQf/dTsjMrs/aPl4vV7XjQUD9sEBcG1rO0bCn4GrstfV0O4lviNWftxbWn/P
-t/Q2Lv5NEP9tJWkexvs1MzxeD3sAR+RYVOplWvNz0muuh9mbf6SEmZHTXW7jtYz/
-5awdlueHwcnCWC5FrHzBZ29TPntiOdS1+SyzFeUvMrBMwBmjvfVz6HodCEdEUMte
-hbz+L6yx+10le919EVq23Bgu+DYdAugl44H5SrtG+qrA+89szG2beZ/AUbhn4Lwj
-Xhy4Fuq96aW6fx6T+JmSQuCT306ivKrTx9unbIOuiKgPZbCcpZ3Xi30lFDaEXnhR
-g9wVw+q7zr/v5kzh/+lfDkkRR0K6sA==
-=PTRl
+iQEyBAEBCgAdFiEE8m422wF7k3FrJQXVFKLelAvuBhMFAmFKL8cACgkQFKLelAvu
+BhOJ3Qf47AQxmkchkvJkf7GurdmStDPHlwAwN+dAAGL1S7Uc7FAwa4vGfFR4aZjk
+kxuYiLLRhOAXak68Rtr8rykUSwjOhul+D35BckCpHbSO3iJzm4Rm0iVcSvYSL9pp
+3vcCoqV2OjlxArlKX+BbC3aSWWcpYNx2+ujBmHYVKYdN/SEW+QRXPHsIAB1qehCE
+LGdtFQ2eXML+E3OoLpKp9xa39tn0yB2dptBD4lNXtZpvejWQUuKr/C9JEB9Wd1SF
+hgy6PDPpKvbWOUpIoy+nKWAGRJAt02X2xQjXICJ3kwo9xx7RZoTuTU3i9hUoqG0f
+icpLKBxyjfM2aHIkme0THMEyJ9sn
+=U/NS
 -----END PGP SIGNATURE-----
 ```
