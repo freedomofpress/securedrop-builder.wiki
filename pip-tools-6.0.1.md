@@ -4,7 +4,7 @@
 
 `pip-tools` has had 93 releases between 26 September 2012 and 22 June 2021.
 
-`pip-tools` is supported by the [Jazzband "collaborative community](https://jazzband.co/) to share the responsibility of maintaining Python-based projects.
+`pip-tools` is supported by the [Jazzband "collaborative community](https://jazzband.co/) to share the responsibility of maintaining Python-based projects".
 
 ### How secure is this dependency?
 
