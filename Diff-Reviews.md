@@ -10,3 +10,6 @@ Below is the list of updates made of any of the dependency and corresponding ver
 - [prompt_toolkit 2.0.9](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/prompt_toolkit-1.0.15--2.0.9)
 - [cryptography 2.7](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/cryptography-2.3-to-2.7)
 - [redis 3.3.11](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/Redis-3.3.11)
+- [`pytz` 2021.1](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/pytz-2021.1)
+- [`pip-tools` 6.0.1](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/pip-tools-6.0.1)
+- [`click` 7.1.2](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/pip-tools-6.0.1)
