@@ -7,7 +7,7 @@ Below is the list of updates made of any of the dependency and corresponding ver
 | Dependency (link to diff review) | Old Version | New Version |
 | --- | --- | --- |
 | [PyYAML](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/PyYAML-5.1) | | 5.1 |
-| [Redis](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/Redis-3.3.11) | 3.3.11 |
+| [Redis](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/Redis-3.3.11) | | 3.3.11 |
 | [SQLAlchemy](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/SQLAlchemy-1.3.3) | | 1.3.3 |
 | [click](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/click-7.1.2) | | 7.1.2 |
 | [cryptography](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/cryptography-2.3-to-2.7) | 2.3 | 2.7 |
