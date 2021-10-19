@@ -1,6 +1,6 @@
 ## How to trigger SDW nightlies
 
-We use the [please-build-nightlies](https://github.com/freedomofpress/securedrop-debian-packaging/tree/please-build-nightlies) branch to trigger the build and deployment of the latest component code on the `main` branches of each component's respective repo (see https://github.com/freedomofpress/securedrop-debian-packaging/commit/c7b1d60e7c9158f94125ac79789986f8c904424e). To do this, first we rebase the branch off the latest on `main`, which will modify the circleci config to fire off the jobs immediately.
+We use the [please-build-nightlies](https://github.com/freedomofpress/securedrop-debian-packaging/tree/please-build-nightlies) branch to trigger the build and deployment of the latest component code on the `main` branches of each component's respective repo (see https://github.com/freedomofpress/securedrop-debian-packaging/commit/c7b1d60e7c9158f94125ac79789986f8c904424e). To do this, first we rebase the branch from `main`, which will modify the circleci config to fire off the jobs immediately.
 
 ## How to do a diff review
 
