@@ -1,3 +1,7 @@
+## How to trigger SDW nightlies
+
+We use the [please-build-nightlies](https://github.com/freedomofpress/securedrop-debian-packaging/tree/please-build-nightlies) branch to trigger build and deployment of the latest securedrop-client code on the `main` brach.
+
 ## How to do a diff review
 
 Follow this step-by-step guide: https://github.com/freedomofpress/securedrop/wiki/Dependency-specification-and-update-policies#step-by-step-procedure
