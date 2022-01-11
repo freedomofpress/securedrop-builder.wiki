@@ -35,7 +35,7 @@ To avoid inadvertently contaminating a build environment with development change
 ```
 qvm-clone debian-10 t-sd-dev
 qvm-volume resize t-sd-dev:root 20G
-qvm-create t-sd-dev-dvm --label blue --template debian-10 --property template_for_dispvms=true
+qvm-create t-sd-dev-dvm --label blue --template t-sd-dev --property template_for_dispvms=true
 qvm-create sd-dev-dvm --label blue --template t-sd-dev-dvm --disp
 qvm-features sd-dev-dvm appmenus-dispvm 1
 ```
