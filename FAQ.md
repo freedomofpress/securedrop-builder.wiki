@@ -28,3 +28,16 @@ Counter arguments:
 ## Why do we care about reproducible wheels?
 
 Any wheels we upload to PyPI should be reproducible so that consumers can verify them. We also care about our external dependencies being reproducible so that we can verify that the wheel came from the source tarball that we diff-reviewed. If all our dependencies were reproducible then we wouldn't need to maintain [local wheels](https://github.com/freedomofpress/securedrop-debian-packaging/tree/main/localwheels). 
+
+## How do I create a local environment suitable for building packages?
+To avoid inadvertently contaminating a build environment with development changes, we'll use a DispVM. All SecureDrop Workstation packages require Debian Buster (as of Q12022), so we'll create a VM hierarchy that's based on Debian 10 as TemplateVM (for customizing system packages), then uses an AppVM based on that template (to customize home directory), and finally a DispVM that reuses that AppVM image and deletes customizations on each run. In dom0, run:
+
+```
+qvm-clone debian-10 t-sd-dev
+qvm-volume resize t-sd-dev:root 20G
+qvm-create t-sd-dev-dvm --label blue --template debian-10 --property template_for_dispvms=true
+qvm-create sd-dev-dvm --label blue --template t-sd-dev-dvm --disp
+qvm-features sd-dev-dvm appmenus-dispvm 1
+```
+
+You may wish to customize the `t-sd-dev-dvm` home directory to contain personal dotfiles, containing your git config and setting `QUBES_GPG_DOMAIN`. Also, you can save time by installing the packages from `make install-deps` inside `t-sd-dev`. When you want to build a package, open a Terminal in `sd-dev-dvm`, clone the necessary repo or repos, and remember to save your [build logs](https://github.com/freedomofpress/build-logs).
