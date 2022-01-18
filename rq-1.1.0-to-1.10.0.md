@@ -1,0 +1,25 @@
+```
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Diff reviewed from:
+
+4f27c6a690d1bd02b9157e615d8819555b9b359c0c4ec8ff0013d160c31b40bb  rq-1.1.0.tar.gz
+be09ec43fae9a75a4d26ea3cd520e5fa3ea2ea8cf481be33e6ec9416f0369cac  rq-1.10.0.tar.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEdmaTpUpHlKoXbAh/oI9k6sAa0IgFAmHnC2EACgkQoI9k6sAa
+0Ig75Q//Q462LE1RNOVEfP5Bvc5WG61Dfwlo+KV9zGuDf9gywZSyAj0y6ftVLhxW
+DNibzAvHzX+Al04nL/Z94pdaXOmr8MDNdwFOjjLEWUK43s1w9BGqPk8RCb1yJaku
+tc0EwBvQ4PakQ27lFgLOYxqK2Oxix/ZG966A6M5S0Srj17/jBgiv2V1+bZfX7wRu
+xryHRIw0CzramJ+M43/0qZzQfcvytaaEPHtnucoxW2ZXmvyaeUmmVqNC+PW4tpdH
+jcg3DSI0IhGcfzX0oHWvXhvetpj443MEqUfFVYG4Hjak4cof9DPMgei3Ra5NP7aJ
+jhSthVZnayATm60Xckv7CCbyt5W3Mv5OPCeU0Od0UYaExToJScvizq4IdFS7u2+i
+TodO9uteRHJXimobgvNaEapK1vBMDgPyWpZgwpcTVefMSv2rzeUXUN0W+WCjgTyz
+1zKk7gCJ0GiLm/gjZMp8ODeqX1J//Zd1e9XSuW3ukf2IysB15zLScXmvsXt2CA0d
+UafB2UxsNRL3Z4DTpklThkuP/zA0I0lryqWxbHTz/C13LT2u/EoRRmhZ4NgAgaHZ
+71UiFq7yr4M05+jilKY0csFPVNCEIv3a0cEOdlzR1h/EW+Q1bIZaUgw+58o1QcqU
+rqtxcw6u5+YY+40Rf9nyXga/5EftgBRfH9rxxflUsRdU7MXC+dk=
+=4bnu
+-----END PGP SIGNATURE-----
+```
