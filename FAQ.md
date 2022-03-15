@@ -41,3 +41,6 @@ qvm-features sd-dev-dvm appmenus-dispvm 1
 ```
 
 You may wish to customize the `t-sd-dev-dvm` home directory to contain personal dotfiles, containing your git config and setting `QUBES_GPG_DOMAIN`. Also, you can save time by installing the packages from `make install-deps` inside `t-sd-dev`. When you want to build a package, open a Terminal in `sd-dev-dvm`, clone the necessary repo or repos, and remember to save your [build logs](https://github.com/freedomofpress/build-logs).
+
+## Which packages are served where?
+See the [Packging server repos and URLs](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/Packaging-server-repos-and-URLs) page.
