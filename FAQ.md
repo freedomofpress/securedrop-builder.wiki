@@ -33,14 +33,18 @@ Any wheels we upload to PyPI should be reproducible so that consumers can verify
 To avoid inadvertently contaminating a build environment with development changes, we'll use a DispVM. All SecureDrop Workstation packages require Debian Buster (as of Q12022), so we'll create a VM hierarchy that's based on Debian 10 as TemplateVM (for customizing system packages), then uses an AppVM based on that template (to customize home directory), and finally a DispVM that reuses that AppVM image and deletes customizations on each run. In dom0, run:
 
 ```
-qvm-clone debian-10 t-sd-dev
+qvm-clone debian-10 t-sd-dev  # Templates default to no NetVM
 qvm-volume resize t-sd-dev:root 20G
-qvm-create t-sd-dev-dvm --label blue --template t-sd-dev --property template_for_dispvms=true
-qvm-create sd-dev-dvm --label blue --template t-sd-dev-dvm --disp
-qvm-features sd-dev-dvm appmenus-dispvm 1
+qvm-create t-sd-dev-dvm --label blue --template t-sd-dev  # This creates an AppVM, which will default to having network access
+qvm-prefs t-sd-dev-dvm template_for_dispvms True  # And now we configure our AppVM to be a template for creating our named DispVM
+qvm-features t-sd-dev-dvm appmenus-dispvm 1
+qvm-create sd-dev-dvm --label blue --template t-sd-dev-dvm --class DispVM  # Create the actual named DispVM
 ```
+When you want to build a package, open a Terminal in `sd-dev-dvm`, clone the necessary repo or repos, and remember to save your [build logs](https://github.com/freedomofpress/build-logs).
 
-You may wish to customize the `t-sd-dev-dvm` home directory to contain personal dotfiles, containing your git config and setting `QUBES_GPG_DOMAIN`. Also, you can save time by installing the packages from `make install-deps` inside `t-sd-dev`. When you want to build a package, open a Terminal in `sd-dev-dvm`, clone the necessary repo or repos, and remember to save your [build logs](https://github.com/freedomofpress/build-logs).
+A couple pointers:
+* You may wish to customize the `t-sd-dev-dvm` home directory to contain personal dotfiles, containing your git config and setting `QUBES_GPG_DOMAIN`
+* You can save time by installing the dependencies for `securedrop-debian-packaging` inside `t-sd-dev` (which doesn't have a network) by cloning the `securedrop-debian-packaging` repo inside `sd-dev-dvm`, `qvm-copy` the repo to `t-sd-dev`, and then run `make install-deps`.
 
 ## Which packages are served where?
 See the [Packging server repos and URLs](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/Packaging-server-repos-and-URLs) page.
