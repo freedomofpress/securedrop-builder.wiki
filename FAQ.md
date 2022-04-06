@@ -44,7 +44,7 @@ When you want to build a package, open a Terminal in `sd-dev-dvm`, clone the nec
 
 A couple pointers:
 * You may wish to customize the `t-sd-dev-dvm` home directory to contain personal dotfiles, containing your git config and setting `QUBES_GPG_DOMAIN`
-* You can save time by installing the dependencies for `securedrop-debian-packaging` inside `t-sd-dev` (which doesn't have a network) by cloning the `securedrop-debian-packaging` repo inside `sd-dev-dvm`, `qvm-copy` the repo to `t-sd-dev`, and then run `make install-deps`.
+* You can save time by installing the dependencies for `securedrop-debian-packaging` inside `t-sd-dev` (which doesn't have a network) by installing these dependencies directly: https://github.com/freedomofpress/securedrop-debian-packaging/blob/c0167ee9f73feab10bf73d1dd1706309eddf4591/scripts/install-deps#L5-L22.
 
 ## Which packages are served where?
 See the [Packging server repos and URLs](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/Packaging-server-repos-and-URLs) page.
