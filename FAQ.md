@@ -32,8 +32,9 @@ Any wheels we upload to PyPI should be reproducible so that consumers can verify
 ## How do I create a local environment suitable for building packages?
 To avoid inadvertently contaminating a build environment with development changes, we'll use a DispVM. All SecureDrop Workstation packages require Debian Buster (as of Q12022), so we'll create a VM hierarchy that's based on Debian 10 as TemplateVM (for customizing system packages), then uses an AppVM based on that template (to customize home directory), and finally a DispVM that reuses that AppVM image and deletes customizations on each run. In dom0, run:
 
+Note: For buster builds, clone `debian-10` instead
 ```
-qvm-clone debian-10 t-sd-dev  # Templates default to no NetVM
+qvm-clone debian-11 t-sd-dev  # Templates default to no NetVM
 qvm-volume resize t-sd-dev:root 20G
 qvm-create t-sd-dev-dvm --label blue --template t-sd-dev  # This creates an AppVM, which will default to having network access
 qvm-prefs t-sd-dev-dvm template_for_dispvms True  # And now we configure our AppVM to be a template for creating our named DispVM
