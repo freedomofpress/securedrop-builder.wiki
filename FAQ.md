@@ -2,7 +2,7 @@
 
 We use the [please-build-nightlies](https://github.com/freedomofpress/securedrop-debian-packaging/tree/please-build-nightlies) branch to trigger the build and deployment of the latest component code on the `main` branches of each component's respective repo. To do this, follow these steps:
 
-0. Ensure this change exists on the `please-build-nightlies` branch: https://github.com/freedomofpress/securedrop-debian-packaging/commit/6c327d39ac221c7d2e86766ac3eecb95a33e08f7#diff-78a8a19706dbd2a4425dd72bdab0502ed7a2cef16365ab7030a5a0588927bf47 (otherwise this process won't work)
+0. Ensure the `build-nightlies-once` workflow exists in `.circleci/config.yml` on the `please-build-nightlies` branch (otherwise this process won't work).
 1. Rebase `please-build-nightlies` from the latest `main`. If `please-build-nightlies` is already up-to-date with `main`, just `git --amend HEAD`.
 2. Now force push this change which will trigger the circleci config to fire off the jobs immediately.
 
