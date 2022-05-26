@@ -1,6 +1,12 @@
 ## How to trigger SDW nightlies
 
-We use the [please-build-nightlies](https://github.com/freedomofpress/securedrop-debian-packaging/tree/please-build-nightlies) branch to trigger the build and deployment of the latest component code on the `main` branches of each component's respective repo (see https://github.com/freedomofpress/securedrop-debian-packaging/commit/c7b1d60e7c9158f94125ac79789986f8c904424e). To do this, first we rebase the branch from `main`, which will modify the circleci config to fire off the jobs immediately.
+We use the [please-build-nightlies](https://github.com/freedomofpress/securedrop-debian-packaging/tree/please-build-nightlies) branch to trigger the build and deployment of the latest component code on the `main` branches of each component's respective repo (see https://github.com/freedomofpress/securedrop-debian-packaging/commit/c7b1d60e7c9158f94125ac79789986f8c904424e). To do this, follow these steps:
+
+0. Ensure this change exists on your local checkout of the `please-build-nightlies` branch: https://github.com/freedomofpress/securedrop-debian-packaging/commit/c7b1d60e7c9158f94125ac79789986f8c904424e
+1. Rebase `please-build-nightlies` from the latest `main`. If `please-build-nightlies` is already up-to-date with `main`, just `git --amend HEAD`.
+2. Now force push this change which will trigger the circleci config to fire off the jobs immediately.
+
+If it's been a while and you don't see your packages on `apt-test`, you can ask someone who is able to ssh to `apt-test.freedom.press` to run `reprepro-auto-publish --regenerate` from the `/var/www/reprepro` directory as the `reprepro` user.
 
 ## How to do a diff review
 
