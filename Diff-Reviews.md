@@ -21,3 +21,4 @@ Below is the list of updates made of any of the dependency and corresponding ver
 | [psutil](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/psutil-5.4.6-to-psutil-5.7.0) | 5.4.6 | 5.7.0 |
 | [pytz](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/pytz-2021.1) | | 2021.1 |
 | [urlib3](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/urllib3-1.24.3) | | 1.24.3 |
+| [cryptography](https://github.com/freedomofpress/securedrop-builder/wiki/cryptography-3.4.7-to-39.0.1) | 3.4.7 | 39.0.1 |
