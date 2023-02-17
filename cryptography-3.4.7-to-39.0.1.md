@@ -1,4 +1,6 @@
-Signed with https://keys.openpgp.org/vks/v1/by-fingerprint/232C58BE3AA9504CD0F2A5CB4DDDAC551950C4F5
+Signed with
+https://keys.openpgp.org/vks/v1/by-fingerprint/232C58BE3AA9504CD0F2A5CB4DDDAC551950C4F5
+https://keyserver.ubuntu.com/pks/lookup?search=232c58be3aa9504cd0f2a5cb4dddac551950c4f5&fingerprint=on&op=index
 
 ```
 -----BEGIN PGP SIGNED MESSAGE-----
