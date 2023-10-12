@@ -6,7 +6,7 @@ Below is the list of updates made of any of the dependency and corresponding ver
 
 | Dependency (link to diff review) | Old Version | New Version |
 | --- | --- | --- |
-| [rq](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/rq-1.1.0-to-1.10.0) | 1.1.0 | 1.10.0 |
+| [Babel](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/Babel-2.9.1-to-2.12.1) | 2.9.1 | 2.12.1 |
 | [Flask-Babel](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/Flask-Babel-0.11.2-to-2.0.0) | 0.11.2 | 2.0.0 |
 | [PyYAML](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/PyYAML-5.1) | | 5.1 |
 | [Redis](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/Redis-3.3.11) | | 3.3.11 |
@@ -20,5 +20,6 @@ Below is the list of updates made of any of the dependency and corresponding ver
 | [prompt_toolkit](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/prompt_toolkit-1.0.15--2.0.9) | 1.0.15 | 2.0.9 |
 | [psutil](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/psutil-5.4.6-to-psutil-5.7.0) | 5.4.6 | 5.7.0 |
 | [pytz](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/pytz-2021.1) | | 2021.1 |
+| [rq](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/rq-1.1.0-to-1.10.0) | 1.1.0 | 1.10.0 |
 | [urlib3](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/urllib3-1.24.3) | | 1.24.3 |
 | [cryptography](https://github.com/freedomofpress/securedrop-builder/wiki/cryptography-3.4.7-to-39.0.1) | 3.4.7 | 39.0.1 |
