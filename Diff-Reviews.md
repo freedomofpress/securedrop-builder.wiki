@@ -16,6 +16,7 @@ Below is the list of updates made of any of the dependency and corresponding ver
 | [click](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/click-6.7-to-8.0.3) | 6.7 | 8.0.3 |
 | [cryptography](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/cryptography-2.3-to-2.7) | 2.3 | 2.7 |
 | [cryptography](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/diff-review-of-cryptography-update-from-2.6.1-to-3.2.1) | 2.6.1 | 3.2.1 |
+| [cryptography](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/cryptography-41.0.3-to-41.0.7) | 41.0.3 | 41.0.7 |
 | [itsdangerous](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/itsdangerous-0.24-to-2.0.1) | 0.24 | 2.0.1 |
 | [pip-tools](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/pip-tools-6.0.1) | | 6.0.1 |
 | [prompt_toolkit](https://github.com/freedomofpress/securedrop-debian-packaging/wiki/prompt_toolkit-1.0.15--2.0.9) | 1.0.15 | 2.0.9 |
