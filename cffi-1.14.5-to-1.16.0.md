@@ -1,3 +1,4 @@
+```
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA256
 
@@ -19,3 +20,4 @@ SnWjUvPk0p4CTWCdy61c9RIB5uP23RiKRq3Nq0GMy6CrPgwmT/qnf+G5VRv+qERg
 XWL/T3EyJEzAW/6Tvn0gTlmlsjnPcYpPnvTD7VHpUd1xKM2YbRY=
 =WiwQ
 -----END PGP SIGNATURE-----
+```
